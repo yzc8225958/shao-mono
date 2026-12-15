@@ -17,9 +17,11 @@
 
 符号和字母用同一支笔，括号、尖号、运算符的端头和转角都照字母的方式处理。连写也不另造符号，只把该连的笔连上：`->` 是横接进尖里，`<>` 是两个尖号的臂相接。
 
+Bold 也从同一套规则生成：每类笔画按自己的比例加粗，笔画之间的白不加，所以字腔不会被吃掉。
+
 ## 特性
 
-- 95 个 ASCII 字符，Regular 一个字重
+- 95 个 ASCII 字符，Regular 和 Bold 两个字重
 - 21 个编程连写，连上后仍占原来的格数，光标和对齐不受影响：
 
   ```text
@@ -31,7 +33,7 @@
 
 ## 安装
 
-下载 [ShaoMono-Regular.ttf](ShaoMono-Regular.ttf)：macOS 双击安装，Windows 右键选“安装”。
+下载 [ShaoMono-Regular.ttf](ShaoMono-Regular.ttf) 和 [ShaoMono-Bold.ttf](ShaoMono-Bold.ttf)，两个都装上：macOS 双击安装，Windows 右键选“安装”。装了 Bold，终端和编辑器显示粗体时才会用它，而不是由系统把 Regular 描粗。
 
 VS Code 的 `settings.json`：
 
@@ -44,7 +46,7 @@ VS Code 的 `settings.json`：
 
 ## English
 
-Shao Mono is an original monospaced font for code. Its shapes come from the structural rules of Chinese calligraphy (one consistent frame, one expressive stroke per letter, a tight top and an open bottom, a centred weight) rather than from decoration. Symbols are drawn with the same pen as the letters, and the 21 ligatures only join strokes that already exist.
+Shao Mono is an original monospaced font for code. Its shapes come from the structural rules of Chinese calligraphy (one consistent frame, one expressive stroke per letter, a tight top and an open bottom, a centred weight) rather than from decoration. Symbols are drawn with the same pen as the letters, and the 21 ligatures only join strokes that already exist. It comes in Regular and Bold; the Bold is generated from the same rules, thickening each kind of stroke by its own ratio while leaving the space between strokes alone, so counters stay open.
 
 ## 许可 · License
 
